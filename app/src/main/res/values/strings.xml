@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">Practice</string>
+
+    <string-array name="countries">
+        <item>Select your country</item>
+        <item>Pakistan</item>
+        <item>United States</item>
+        <item>United Kingdom</item>
+        <item>Other</item>
+    </string-array>
+
+    <!-- Cities for Pakistan -->
+    <string-array name="cities_pakistan">
+        <item>Select your city</item>
+        <item>Karachi</item>
+        <item>Lahore</item>
+        <item>Islamabad</item>
+    </string-array>
+
+    <!-- Cities for United States -->
+    <string-array name="cities_usa">
+        <item>Select your city</item>
+        <item>New York</item>
+        <item>Los Angeles</item>
+        <item>Chicago</item>
+    </string-array>
+
+    <!-- Cities for United Kingdom -->
+    <string-array name="cities_uk">
+        <item>Select your city</item>
+        <item>London</item>
+        <item>Manchester</item>
+        <item>Birmingham</item>
+    </string-array>
+
+    <!-- Default/Other Cities -->
+    <string-array name="cities_other">
+        <item>Select your city</item>
+        <item>Other City</item>
+    </string-array>
+
+    <string-array name="cities_empty">
+        <item>Please select country first</item>
+    </string-array>
+</resources>

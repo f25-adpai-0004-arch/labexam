@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Practice</string>
+
+    <string-array name="countries">
+        <item>Select your country</item>
+        <item>Pakistan</item>
+        <item>United States</item>
+        <item>United Kingdom</item>
+        <item>Canada</item>
+        <item>Australia</item>
+        <item>India</item>
+        <item>Germany</item>
+        <item>France</item>
+        <item>UAE</item>
+        <item>Saudi Arabia</item>
+        <item>Turkey</item>
+        <item>Other</item>
+    </string-array>
+</resources>
